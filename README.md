@@ -29,4 +29,4 @@ curl "localhost:8000/search?q=why do pods restart"
 - Kubernetes delivery: Helm values per environment, probes, resource limits, HPA
 - SRE habits: metrics endpoint, structured logs, graceful degradation when the embedder is down
 
-— Purushottam Borase · Senior DevOps / Platform Engineer · github.com/devopsparth
+— Purushottam Borase · Senior DevOps / Platform Engineer · github.com/purushottam-borase
