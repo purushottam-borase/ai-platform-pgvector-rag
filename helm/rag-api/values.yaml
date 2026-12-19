@@ -1,0 +1,7 @@
+replicaCount: 2
+image: { repository: ghcr.io/devopsparth/rag-api, tag: latest }
+resources:
+  requests: { cpu: "100m", memory: "256Mi" }
+  limits: { cpu: "500m", memory: "512Mi" }
+autoscaling: { enabled: true, minReplicas: 2, maxReplicas: 6, targetCPU: 70 }
+databaseUrlSecret: rag-db-url
